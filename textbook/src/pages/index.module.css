@@ -1,0 +1,104 @@
+/* Hero Section */
+.heroBanner {
+  padding: 6rem 2rem;
+  background: #000000; /* pure black background */
+  color: #aaff00;
+  text-align: center;
+  border-radius: 1rem;
+  box-shadow: 0 15px 35px rgba(0, 255, 0, 0.4); /* soft green glow */
+  transition: background 0.5s ease;
+}
+
+/* Hero Title */
+.hero__title {
+  font-size: 3.5rem;
+  font-weight: 900;
+  margin-bottom: 1rem;
+  color: #00ff00; /* neon green */
+  text-shadow: 0 0 8px #00ff00, 0 0 16px #66ff66; /* smooth neon glow */
+  transition: transform 0.5s ease, text-shadow 0.5s ease;
+}
+
+.hero__title:hover {
+  transform: scale(1.05) rotate(-1deg);
+  text-shadow: 0 0 12px #00ff00, 0 0 24px #66ff66;
+}
+
+/* Hero Subtitle */
+.hero__subtitle {
+  font-size: 1.5rem;
+  color: #ccff99;
+  margin-bottom: 2rem;
+  text-shadow: 0 0 4px #00ff00; /* subtle green glow */
+  transition: color 0.4s ease;
+}
+
+/* Buttons container */
+.buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Neon button */
+.button--secondary {
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+  border-radius: 0.75rem;
+  background: #001100; /* very dark green */
+  color: #00ff00; /* neon green text */
+  border: 2px solid #00ff00;
+  text-shadow: 0 0 8px #00ff00;
+  box-shadow: 0 0 15px #00ff00, 0 0 25px #66ff66;
+  transition: all 0.4s ease;
+}
+
+.button--secondary:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 25px #00ff00, 0 0 35px #66ff66;
+  color: #ffffff;
+  background: #003300; /* slightly lighter dark green on hover */
+}
+
+/* ======================= */
+/* Responsive Styles */
+/* ======================= */
+
+/* Tablets & Small Screens */
+@media (max-width: 992px) {
+  .hero__title {
+    font-size: 3rem;
+  }
+  .hero__subtitle {
+    font-size: 1.3rem;
+  }
+  .button--secondary {
+    font-size: 1.1rem;
+    padding: 0.9rem 1.8rem;
+  }
+}
+
+/* Mobile Devices */
+@media (max-width: 768px) {
+  .heroBanner {
+    padding: 4rem 1.5rem;
+  }
+  .hero__title {
+    font-size: 2.5rem;
+  }
+  .hero__subtitle {
+    font-size: 1.1rem;
+  }
+  .buttons {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  .button--secondary {
+    width: 100%;
+    max-width: 250px;
+    margin: 0 auto;
+    padding: 0.8rem 1.5rem;
+  }
+}

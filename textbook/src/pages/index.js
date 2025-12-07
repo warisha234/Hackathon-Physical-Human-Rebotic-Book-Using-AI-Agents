@@ -1,0 +1,51 @@
+import clsx from 'clsx';
+import Link from '@docusaurus/Link';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import Layout from '@theme/Layout';
+import HomepageFeatures from '@site/src/components/HomepageFeatures';
+import Heading from '@theme/Heading';
+import styles from './index.module.css';
+import ChatBot from '@site/src/components/HomepageFeatures/ChatBot'; 
+
+function HomepageHeader() {
+  const {siteConfig} = useDocusaurusContext();
+  return (
+    <header className={clsx('hero hero--primary', styles.heroBanner)}>
+      <div className="container">
+        <Heading as="h1" className={styles.hero__title}>
+          {siteConfig.title}
+        </Heading>
+        <p className={styles.hero__subtitle}>
+          {siteConfig.tagline}
+        </p>
+        <div className={styles.buttons}>
+          <Link
+            className="button button--secondary button--lg"
+            to="/docs/intro">
+            Human Robotic AI Book in Details 📚
+          </Link>
+          <Link
+            className="button button--secondary button--lg"
+            to="/blog">
+            Visit the AI Blog ✨
+          </Link>
+        </div>
+      </div>
+    </header>
+  );
+}
+
+export default function Home() {
+  const {siteConfig} = useDocusaurusContext();
+  return (
+    <Layout
+      title={`Welcome to ${siteConfig.title}`}
+      description="Explore the Human Robotic AI Book with futuristic examples">
+      <HomepageHeader />
+      <main>
+        <HomepageFeatures />
+        <ChatBot /> {/* <-- Add the ChatBot here */}
+      </main>
+    </Layout>
+  );
+}
